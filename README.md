@@ -92,4 +92,3 @@ Leading e-commerce platform for electronic goods.
 | [**city-platform-frontend**](https://github.com/Neiz-Kap/city-platform-frontend) | Real-time dashboard for monitoring citizen requests | Next.js 16, React 19, TanStack Query |
 | [**RMRP-test-task**](https://github.com/Neiz-Kap/RMRP-test-task) | Take-home task: 10×10 matrix analysis, zero dependencies, brute-force-verified | Node.js, TypeScript |
 | [**hackaton-frontend**](https://github.com/Neiz-Kap/hackaton-frontend) | Hackathon: call-center platform with stress-relief techniques for operators | React, Vite, TypeScript |
-| [**nix-config**](https://github.com/Neiz-Kap/nix-config) | Declarative macOS + Arch Linux setup | Nix, home-manager |
